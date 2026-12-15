@@ -193,14 +193,37 @@
         "timestamp": 1797028624,
         "total": 261,
         "window": 1
+      },
+      {
+        "heating": 496,
+        "phases": {
+          "HEATING_CHAMBER": 1462,
+          "HOMING": 21,
+          "PURGING": 199
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797179878,
+        "total": 1708,
+        "window": 1
+      },
+      {
+        "heating": 713,
+        "phases": {
+          "HOMING": 15,
+          "PURGING": 186
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797359350,
+        "total": 1743,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"BFI-VT_Housing_Symmetrical_x2_ABS_1h12m.gcode\",\"job_id\":\"000301\",\"object_height\":15.0,\"start_time\":1797028362.5567784}",
-        "outlines": "{\"filename\":\"BFI-VT_Housing_Symmetrical_x2_ABS_1h12m.gcode\",\"objects\":[[[128.8,249.4],[131.1,245.4],[139.3,243.4],[157.4,243.4],[175.9,245.4],[177.8,248.8],[177.8,254.0],[175.9,257.4],[131.1,257.4],[128.8,253.4],[128.8,249.4]],[[128.8,225.4],[131.1,221.4],[139.3,219.4],[157.4,219.4],[175.9,221.4],[177.8,224.8],[177.8,230.0],[175.9,233.4],[131.1,233.4],[128.8,229.4],[128.8,225.4]],[[158.5,151.5],[159.4,150.0],[163.5,147.5],[169.5,147.5],[173.6,150.0],[174.5,151.5],[174.5,196.5],[173.6,198.0],[169.5,200.5],[163.5,200.5],[159.4,198.0],[158.5,196.5],[158.5,151.5]],[[132.5,151.5],[133.4,150.0],[137.5,147.5],[143.5,147.5],[147.6,150.0],[148.5,151.5],[148.5,196.5],[147.6,198.0],[143.5,200.5],[137.5,200.5],[133.4,198.0],[132.5,196.5],[132.5,151.5]]]}"
+        "last_occupied": "{\"filename\":\"lej_baza_ABS_59m10s.gcode\",\"job_id\":\"000303\",\"object_height\":22.2,\"start_time\":1797357606.5856876}",
+        "outlines": "{\"filename\":\"lej_baza_ABS_59m10s.gcode\",\"objects\":[[[100.0,100.0],[200.0,100.0],[200.0,200.0],[100.0,200.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -293,7 +316,7 @@
             "temperature_fan RPI_CM4",
             "temperature_sensor mcu_toolhead"
           ],
-          "timestamp": "2026-12-12T17:50:53Z"
+          "timestamp": "2026-12-12T21:33:16Z"
         },
         "optional": []
       },
@@ -347,20 +370,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.739444444445245
+            "used_h": 7.32472222222327
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.739444444445245
+            "used_h": 7.32472222222327
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.739444444445245
+            "used_h": 7.32472222222327
           }
         },
-        "total_h": 5.739444444445245
+        "total_h": 7.32472222222327
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -472,10 +495,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.107951045036316
+        "heat_rate": 1.001291036605835
       },
       "heater_bed": {
-        "heat_rate": 2.797088623046875
+        "heat_rate": 4.907530307769775
       }
     }
   },
