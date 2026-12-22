@@ -3,3 +3,4 @@ printer-2*_*.cfg
 *.backup
 *.tar
 *.gz
+_wobblescope_results/
