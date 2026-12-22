@@ -1,0 +1,215 @@
+{
+ "type": "wobblescope",
+ "session": "20261220-001903",
+ "wobblescope": {
+  "version": "0.5.0"
+ },
+ "request": {
+  "min_speed": 2.0,
+  "max_speed": 200.0,
+  "speed_increment": 2.0,
+  "size": 100.0,
+  "z_height": 20.0,
+  "accel": 3000.0,
+  "travel_speed": 120.0,
+  "chips": [
+   "adxl345"
+  ]
+ },
+ "pairs": 2,
+ "warmup": true,
+ "error": null,
+ "runs": [
+  {
+   "arm": "warm",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 32.0,
+     "extruder": 32.9
+    }
+   },
+   "start": "2026-12-20 00:19:03",
+   "session_id": "vibrations-20261219T231903Z",
+   "end": "2026-12-20 00:32:29",
+   "outcome": "complete",
+   "bytes": 16204724,
+   "sha256": "d8f4278fc1fcffd2533147bf98b3a294a3dd8d1ac168d6599e6ec961c36002bb",
+   "pinned": true
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 31.9,
+     "extruder": 32.6
+    }
+   },
+   "start": "2026-12-20 00:32:29",
+   "session_id": "vibrations-20261219T233229Z",
+   "end": "2026-12-20 00:45:50",
+   "outcome": "complete",
+   "bytes": 17173082,
+   "sha256": "5b030892edd33421c1744e0ded9a6287cd105829b34bdd5c47d4a6331f7f0a85",
+   "pinned": true
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 31.8,
+     "extruder": 32.3
+    }
+   },
+   "start": "2026-12-20 00:45:50",
+   "session_id": "vibrations-20261219T234550Z",
+   "end": "2026-12-20 00:59:11",
+   "outcome": "complete",
+   "bytes": 15784937,
+   "sha256": "bfec6a69fcbd131c9ab1a07e3e327e5d68b3dfd958d22d50cc36b0caa566c84a",
+   "pinned": true
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 31.6,
+     "extruder": 32.1
+    }
+   },
+   "start": "2026-12-20 00:59:11",
+   "session_id": "vibrations-20261219T235911Z",
+   "end": "2026-12-20 01:12:32",
+   "outcome": "complete",
+   "bytes": 15820588,
+   "sha256": "a2750082443a2c1be6bf48b97ea0c59cab1980f5e19d891f3ce534c2964bbfa4",
+   "pinned": true
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 31.5,
+     "extruder": 31.9
+    }
+   },
+   "start": "2026-12-20 01:12:32",
+   "session_id": "vibrations-20261220T001232Z",
+   "end": "2026-12-20 01:25:53",
+   "outcome": "complete",
+   "bytes": 16485267,
+   "sha256": "0be224486a2b6b872cda533702265c4a2b0a911ce33f9ddd7e4023efb1edccde",
+   "pinned": true
+  }
+ ],
+ "kinematics": "corexy",
+ "period_mm": 0.8,
+ "meta": {
+  "time": "2026-12-20 01:25:54",
+  "plugin": "0.16.0",
+  "software": "v0.14.0-17-g9ef7a5b0-dirty",
+  "firmware": "Klipper",
+  "step_history": "last-edge",
+  "kinematics": "corexy",
+  "harmonics": [
+   1,
+   2,
+   4
+  ],
+  "motor_harmonics": {
+   "stepper_x": [
+    1,
+    2,
+    4
+   ],
+   "stepper_y": [
+    1,
+    2,
+    4
+   ]
+  },
+  "steppers": {
+   "stepper_x": {
+    "step_dist": 0.00625,
+    "dir_inverted": false,
+    "phases": 128,
+    "driver": "tmc5160",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 4,
+    "hstrt": 7,
+    "hend": 9,
+    "tbl": 1,
+    "tpfd": 3,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 0,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 31,
+    "globalscaler": 142,
+    "multistep_filt": 1,
+    "wavetable": "default",
+    "run_current": 1.7,
+    "period_mm": 0.8
+   },
+   "stepper_y": {
+    "step_dist": 0.00625,
+    "dir_inverted": false,
+    "phases": 128,
+    "driver": "tmc5160",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 4,
+    "hstrt": 7,
+    "hend": 9,
+    "tbl": 1,
+    "tpfd": 3,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 0,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 31,
+    "globalscaler": 142,
+    "multistep_filt": 1,
+    "wavetable": "default",
+    "run_current": 1.7,
+    "period_mm": 0.8
+   }
+  }
+ }
+}

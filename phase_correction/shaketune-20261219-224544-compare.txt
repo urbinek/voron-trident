@@ -1,0 +1,22 @@
+Shake&Tune vibrations profile, phase correction OFF vs ON
+runs in recording order: off,on,on,off; 100 speeds, 2-200 mm/s toolhead speed, SIZE=100 ACCEL=3000
+
+Shake&Tune's energy (whole recording, all axes, 0-1000 Hz), area under the per-motor curves:
+  motor A (45 deg): -73 % (95 % CI -74 % ... -72 %, 2 pairs)
+  motor B (135 deg): -76 % (95 % CI -79 % ... -73 %, 2 pairs)
+  both motors:      -74 % (95 % CI -76 % ... -72 %, 2 pairs)
+  energy is amplitude squared; as amplitude: both motors -49 %
+  same-state runs differ by: OFF +1 %, ON +0 % (largest/smallest - 1)
+
+Constant-speed part only, 5-1000 Hz:
+  at the motor harmonics (H1,2,4): -89 % (95 % CI -91 % ... -86 %, 2 pairs); as amplitude -67 %
+  other motor orders (H1..16 not calibrated, line skirts): -63 % (95 % CI -71 % ... -53 %, 2 pairs)
+  far from every motor order (control, should stay ~0): -15 % (95 % CI -29 % ... +0 %, 2 pairs)
+  total: -78 % (95 % CI -81 % ... -74 %, 2 pairs)
+  the harmonics carried 76 % of the OFF energy, the control 11 %
+
+As displacement (acceleration / (2 pi f)^2, RMS over the speeds):
+  at the motor harmonics: -76 % (95 % CI -81 % ... -70 %, 2 pairs)
+  total 5-1000 Hz: -20 % (95 % CI -43 % ... +11 %, 2 pairs)
+
+Bad peaks: Shake&Tune's own count OFF 7 / ON 6 (each relative to its own maximum, NOT comparable); with OFF's threshold and scale for both: OFF 7 / ON 0

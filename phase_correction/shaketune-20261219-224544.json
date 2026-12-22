@@ -1,0 +1,193 @@
+{
+ "type": "shaketune",
+ "session": "20261219-224544",
+ "command": "CREATE_VIBRATIONS_PROFILE",
+ "params": {
+  "SIZE": 100.0,
+  "Z_HEIGHT": 20.0,
+  "MAX_SPEED": 200.0,
+  "SPEED_INCREMENT": 2.0,
+  "ACCEL": 3000.0,
+  "TRAVEL_SPEED": 120.0
+ },
+ "pairs": 2,
+ "warmup": true,
+ "runs": [
+  {
+   "arm": "warm",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 33.5,
+     "extruder": 33.8
+    }
+   },
+   "start": "2026-12-19 22:45:44",
+   "end": "2026-12-19 22:59:48",
+   "stdata": "vibrationsprofile_20261219_224544.stdata",
+   "sha256": "370b3b24ac89081043d81b53379582d41a168e5c6bdc6207d1c4dc7759a234c2"
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 32.8,
+     "extruder": 33.3
+    }
+   },
+   "start": "2026-12-19 22:59:48",
+   "end": "2026-12-19 23:13:51",
+   "stdata": "vibrationsprofile_20261219_225948.stdata",
+   "sha256": "61f535d50498f6c2e01fc9574d2b4cf5d5b3a1c53bd9eba0a904a57b5a6e5a14"
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 32.4,
+     "extruder": 33.0
+    }
+   },
+   "start": "2026-12-19 23:13:51",
+   "end": "2026-12-19 23:27:54",
+   "stdata": "vibrationsprofile_20261219_231351.stdata",
+   "sha256": "319495838d4a20cd6876d9e008d7c26fb9daa620f5ac8c577757159b26713a67"
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 32.2,
+     "extruder": 32.9
+    }
+   },
+   "start": "2026-12-19 23:27:54",
+   "end": "2026-12-19 23:41:58",
+   "stdata": "vibrationsprofile_20261219_232754.stdata",
+   "sha256": "edcf2e2e6bb0ec53165064a4000dd1ac6a1b4c7ab68205f5173e42ac9d30e202"
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 32.0,
+     "extruder": 32.8
+    }
+   },
+   "start": "2026-12-19 23:41:58",
+   "end": "2026-12-19 23:56:01",
+   "stdata": "vibrationsprofile_20261219_234158.stdata",
+   "sha256": "e24ef9b729ecefc0bff250f78b7df408d5e8170a319dbd016e16f58b75b3f24b"
+  }
+ ],
+ "kinematics": "corexy",
+ "period_mm": 0.8,
+ "meta": {
+  "time": "2026-12-19 23:56:02",
+  "plugin": "0.16.0",
+  "software": "v0.14.0-17-g9ef7a5b0-dirty",
+  "firmware": "Klipper",
+  "step_history": "last-edge",
+  "kinematics": "corexy",
+  "harmonics": [
+   1,
+   2,
+   4
+  ],
+  "motor_harmonics": {
+   "stepper_x": [
+    1,
+    2,
+    4
+   ],
+   "stepper_y": [
+    1,
+    2,
+    4
+   ]
+  },
+  "steppers": {
+   "stepper_x": {
+    "step_dist": 0.00625,
+    "dir_inverted": false,
+    "phases": 128,
+    "driver": "tmc5160",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 4,
+    "hstrt": 7,
+    "hend": 9,
+    "tbl": 1,
+    "tpfd": 3,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 0,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 31,
+    "globalscaler": 142,
+    "multistep_filt": 1,
+    "wavetable": "default",
+    "run_current": 1.7,
+    "period_mm": 0.8
+   },
+   "stepper_y": {
+    "step_dist": 0.00625,
+    "dir_inverted": false,
+    "phases": 128,
+    "driver": "tmc5160",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 4,
+    "hstrt": 7,
+    "hend": 9,
+    "tbl": 1,
+    "tpfd": 3,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 0,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 31,
+    "globalscaler": 142,
+    "multistep_filt": 1,
+    "wavetable": "default",
+    "run_current": 1.7,
+    "period_mm": 0.8
+   }
+  }
+ }
+}
